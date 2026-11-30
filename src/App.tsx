@@ -1,3 +1,4 @@
+import { catalogAudioUrl } from './catalog-playback-url';
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -201,7 +202,7 @@ export const SCENES: SceneDefinition[] = [
 /** Remote `songs` columns used in UI (avoid `select('*')` payload). Full rows load after idle. */
 /**
  * Phase A2 安全收口：anon 前端不再 SELECT `midi_url` / `musicxml_url`，避免任何未登录访客
- * 通过 PostgREST 直接拿到付费谱面源文件直链。`audio_url` 暂时保留以维持普通播放。
+ * 通过 PostgREST 直接拿到付费谱面源文件直链。`has_audio` 控制普通播放入口，音频由服务端签发。
  * `has_practice_mode` 仅作为 UI 标志位，真正资源 URL 必须经 Practice broker 签发（待 Phase C）。
  *
  * 排序字段（`list_sort_published_at_ms` / `list_sort_source`）：build-songs-manifest 写回
@@ -210,18 +211,17 @@ export const SCENES: SceneDefinition[] = [
  * 表现为「新导入歌曲掉到列表末端」（df96529 修复前的现象）。
  */
 const SUPABASE_REMOTE_SONG_COLUMNS =
-  'id,slug,title,artist,created_at,primary_category,secondary_category,duration,audio_url,cover_url,has_practice_mode,youtube_url,sheet_url,source_song_title,source_artist,source_cover_url,source_album,source_release_year,source_category,source_genre,metadata_source,metadata_confidence,metadata_status,metadata_candidates,list_sort_published_at_ms,list_sort_source';
+  'id,slug,title,artist,created_at,primary_category,secondary_category,duration,has_audio,cover_url,has_practice_mode,youtube_url,sheet_url,source_song_title,source_artist,source_cover_url,source_album,source_release_year,source_category,source_genre,metadata_source,metadata_confidence,metadata_status,metadata_candidates,list_sort_published_at_ms,list_sort_source';
 
 const SUPABASE_SONGS_BUCKET = (import.meta.env.VITE_SUPABASE_SONGS_BUCKET as string | undefined)?.trim() || 'songs';
 
 /**
- * 与 `scripts/build-songs-manifest.ts` 的 `toPublicStorageUrl` 一致：库内若存相对路径（如 `songs/slug/audio.mp3`），
- * 必须展开为 `https://…/storage/v1/object/public/{bucket}/…`，否则浏览器会把 `audio.mp3` 解析成站点根路径 `/audio.mp3`。
+ * Existing relative cover paths continue resolving through Supabase Storage.
  */
 function mapSupabaseRowToRemoteTrack(song: Record<string, unknown>): Track {
   const supabaseUrl = import.meta.env.VITE_SUPABASE_URL as string | undefined;
   const resolve = (v: unknown) => toSupabaseStoragePublicUrl(supabaseUrl, SUPABASE_SONGS_BUCKET, v as string | undefined);
-  const audioUrl = resolve(song.audio_url);
+  const audioUrl = song.has_audio === true ? catalogAudioUrl(String(song.id)) : '';
   const coverUrl = resolve(song.cover_url) || '';
   const sourceCoverUrl = resolve(song.source_cover_url) || undefined;
   /**
@@ -945,7 +945,7 @@ export default function App() {
       const loadRemoteSongsWhenIdle = () => {
         if (cancelled) return;
         void (async () => {
-          const { data, error } = await supabase.from('songs').select(SUPABASE_REMOTE_SONG_COLUMNS);
+          const { data, error } = await supabase.from('catalog_songs_v2').select(SUPABASE_REMOTE_SONG_COLUMNS);
           if (cancelled) return;
           if (error) {
             console.error('Error fetching songs:', error);

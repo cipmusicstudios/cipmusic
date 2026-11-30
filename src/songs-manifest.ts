@@ -1,3 +1,4 @@
+import { catalogPlaybackUrl } from './catalog-playback-url';
 import type { Track } from './types/track';
 import { normalizeTextStatic } from './category-keys';
 import { isRealBilibiliUrl, isRealSheetUrl, isRealYoutubeWatchUrl } from './track-display';
@@ -621,6 +622,7 @@ export function manifestEntryToTrack(entry: SongManifestEntry): Track {
   const bili =
     e.bilibiliVideoUrl && isRealBilibiliUrl(e.bilibiliVideoUrl) ? e.bilibiliVideoUrl : undefined;
 
+  const audioUrl = catalogPlaybackUrl(e.id, e.mp3Url);
   return {
     id: e.id,
     title: e.displayTitle || e.title,
@@ -629,7 +631,7 @@ export function manifestEntryToTrack(entry: SongManifestEntry): Track {
     tags: e.tags,
     categoryFilterKeys: e.categoryKeys.length ? e.categoryKeys : undefined,
     duration: e.duration,
-    audioUrl: e.mp3Url,
+    audioUrl,
     coverUrl: e.coverUrl,
     youtubeUrl: yt,
     bilibiliUrl: bili,
@@ -673,7 +675,7 @@ export function manifestEntryToTrack(entry: SongManifestEntry): Track {
         cover: e.coverUrl,
       },
       assets: {
-        audioUrl: e.mp3Url,
+        audioUrl,
         midiUrl: e.midiUrl || undefined,
         musicxmlUrl: e.musicXmlUrl || undefined,
         hasPracticeAssets: practiceEnabled,
