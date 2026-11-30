@@ -4,6 +4,496 @@
   "chunkIndex": 2,
   "tracks": [
     {
+      "id": "426d9ab5-e4ad-49e6-b51c-11baa5044924",
+      "title": "Girls never die",
+      "displayTitle": "Girls never die",
+      "originalArtist": "tripleS",
+      "canonicalArtistId": "triples",
+      "canonicalArtistDisplayName": "tripleS",
+      "artistReviewStatus": "ok",
+      "artistResolutionNotes": [
+        "priority_explicit_artist_in_haystack"
+      ],
+      "tags": [
+        "韩流流行"
+      ],
+      "categoryKeys": [
+        "kpop"
+      ],
+      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/13/3e/e1133e61-680f-babf-0177-e0fe29903a4d/198391991660.jpg/600x600bb.jpg",
+      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/girls-never-die/audio.mp3",
+      "duration": "03:06",
+      "durationSeconds": 186,
+      "hasPracticeMode": true,
+      "importSource": "remote",
+      "slug": "girls never die",
+      "youtubeVideoUrl": "https://www.youtube.com/watch?v=dLm6Y2-49zY",
+      "youtubeVideoTitle": null,
+      "youtubeVideoId": "dLm6Y2-49zY",
+      "bilibiliVideoUrl": null,
+      "sheetUrl": "https://mymusic.st/cipmusic/176514",
+      "linkStatus": "linked",
+      "artists": {
+        "zhHans": "tripleS",
+        "zhHant": "tripleS",
+        "en": "tripleS"
+      },
+      "supabaseCreatedAt": "2026-04-14T02:27:34.7858+00:00",
+      "youtubeSortIndex": 192,
+      "youtubePublishedAt": "2024-06-14T12:00:00.000Z",
+      "listSortPublishedAtMs": 1718366400000,
+      "listSortPublishedAt": "2024-06-14T12:00:00.000Z",
+      "listSortSource": "youtube_published"
+    },
+    {
+      "id": "9dfbd83b-7db9-4380-8400-791ab653a871",
+      "title": "春雪",
+      "displayTitle": "春雪",
+      "originalArtist": "周深、钟天利",
+      "canonicalArtistId": "zhou-shen",
+      "canonicalArtistDisplayName": "周深",
+      "artistReviewStatus": "ok",
+      "tags": [
+        "华语流行"
+      ],
+      "categoryKeys": [
+        "cpop"
+      ],
+      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/00/dd/9200dd38-8496-8290-23f4-eb2d5a84f374/198391561894.jpg/600x600bb.jpg",
+      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/track-cc94c7050f/audio.mp3",
+      "duration": "03:25",
+      "durationSeconds": 205,
+      "hasPracticeMode": true,
+      "importSource": "remote",
+      "slug": "春雪",
+      "youtubeVideoUrl": "https://www.youtube.com/watch?v=Sic1gpYtoeY",
+      "youtubeVideoTitle": null,
+      "youtubeVideoId": "Sic1gpYtoeY",
+      "bilibiliVideoUrl": null,
+      "sheetUrl": "https://mymusic.st/cipmusic/175962",
+      "linkStatus": "linked",
+      "titles": {
+        "zhHans": "春雪",
+        "en": "Chun Xue"
+      },
+      "artists": {
+        "zhHans": "周深",
+        "zhHant": "周深",
+        "en": "Zhou Shen"
+      },
+      "supabaseCreatedAt": "2026-04-14T02:42:49.585199+00:00",
+      "youtubeSortIndex": 193,
+      "youtubePublishedAt": "2024-06-11T12:00:00.000Z",
+      "listSortPublishedAtMs": 1718107200000,
+      "listSortPublishedAt": "2024-06-11T12:00:00.000Z",
+      "listSortSource": "youtube_published"
+    },
+    {
+      "id": "ddc5766f-fe99-439e-84ac-a8dff83104ff",
+      "title": "How sweet",
+      "displayTitle": "How sweet",
+      "originalArtist": "NewJeans",
+      "canonicalArtistId": "newjeans",
+      "canonicalArtistDisplayName": "NewJeans",
+      "artistReviewStatus": "ok",
+      "artistResolutionNotes": [
+        "priority_explicit_artist_in_haystack"
+      ],
+      "tags": [
+        "韩流流行"
+      ],
+      "categoryKeys": [
+        "kpop"
+      ],
+      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/68/ca/bf68ca64-4acd-543f-bc78-455f11f06105/196922889738_Cover.jpg/600x600bb.jpg",
+      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/how-sweet/audio.mp3",
+      "duration": "03:33",
+      "durationSeconds": 213,
+      "hasPracticeMode": true,
+      "importSource": "remote",
+      "slug": "how sweet",
+      "youtubeVideoUrl": "https://www.youtube.com/watch?v=EF2rWwl0kdk",
+      "youtubeVideoTitle": null,
+      "youtubeVideoId": "EF2rWwl0kdk",
+      "bilibiliVideoUrl": null,
+      "sheetUrl": "https://mymusic.st/cipmusic/175413",
+      "linkStatus": "linked",
+      "artists": {
+        "zhHans": "NewJeans",
+        "zhHant": "NewJeans",
+        "en": "NewJeans"
+      },
+      "supabaseCreatedAt": "2026-04-14T02:28:23.431292+00:00",
+      "youtubeSortIndex": 194,
+      "youtubePublishedAt": "2024-06-07T12:00:00.000Z",
+      "listSortPublishedAtMs": 1717761600000,
+      "listSortPublishedAt": "2024-06-07T12:00:00.000Z",
+      "listSortSource": "youtube_published"
+    },
+    {
+      "id": "8a09edfe-5fee-46fc-8435-6343529e3722",
+      "title": "青春赞歌",
+      "displayTitle": "青春赞歌",
+      "originalArtist": "SEVENTEEN",
+      "canonicalArtistId": "seventeen",
+      "canonicalArtistDisplayName": "SEVENTEEN",
+      "artistReviewStatus": "ok",
+      "artistResolutionNotes": [
+        "priority_explicit_artist_in_haystack"
+      ],
+      "tags": [
+        "韩流流行"
+      ],
+      "categoryKeys": [
+        "kpop"
+      ],
+      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2736c498180e56f57e7d7bcdb86",
+      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/track-ccded00566/audio.mp3",
+      "duration": "03:30",
+      "durationSeconds": 210,
+      "hasPracticeMode": true,
+      "importSource": "remote",
+      "slug": "青春赞歌",
+      "youtubeVideoUrl": "https://www.youtube.com/watch?v=aI5_4CkzaU0",
+      "youtubeVideoTitle": null,
+      "youtubeVideoId": "aI5_4CkzaU0",
+      "bilibiliVideoUrl": null,
+      "sheetUrl": "https://mymusic.st/cipmusic/173189",
+      "linkStatus": "linked",
+      "titles": {
+        "zhHans": "青春赞歌",
+        "en": "Qing Chun Zan Ge"
+      },
+      "artists": {
+        "zhHans": "SEVENTEEN",
+        "zhHant": "SEVENTEEN",
+        "en": "SEVENTEEN"
+      },
+      "supabaseCreatedAt": "2026-04-14T02:48:05.456854+00:00",
+      "youtubeSortIndex": 196,
+      "youtubePublishedAt": "2024-05-28T12:00:00.000Z",
+      "listSortPublishedAtMs": 1716897600000,
+      "listSortPublishedAt": "2024-05-28T12:00:00.000Z",
+      "listSortSource": "youtube_published"
+    },
+    {
+      "id": "4aa72884-1432-4792-873d-234f856a0347",
+      "title": "借过一下",
+      "displayTitle": "借过一下",
+      "originalArtist": "周深",
+      "canonicalArtistId": "zhou-shen",
+      "canonicalArtistDisplayName": "周深",
+      "artistReviewStatus": "ok",
+      "artistResolutionNotes": [
+        "priority_explicit_artist_in_haystack"
+      ],
+      "tags": [
+        "华语流行",
+        "影视"
+      ],
+      "categoryKeys": [
+        "cpop",
+        "film"
+      ],
+      "coverUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001jyyWD1QT1wS.jpg",
+      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/track-5207c166cb/audio.mp3",
+      "duration": "04:56",
+      "durationSeconds": 296,
+      "hasPracticeMode": true,
+      "importSource": "remote",
+      "slug": "借过一下",
+      "youtubeVideoUrl": "https://www.youtube.com/watch?v=D-Z5fX0fL8k",
+      "youtubeVideoTitle": null,
+      "youtubeVideoId": "D-Z5fX0fL8k",
+      "bilibiliVideoUrl": null,
+      "sheetUrl": "https://www.mymusic5.com/cipmusic/172579",
+      "linkStatus": "linked",
+      "titles": {
+        "zhHans": "借过一下",
+        "en": "Jie Guo Yi Xia"
+      },
+      "artists": {
+        "zhHans": "周深",
+        "zhHant": "周深",
+        "en": "Zhou Shen"
+      },
+      "supabaseCreatedAt": "2026-04-14T02:36:34.734484+00:00",
+      "youtubeSortIndex": 197,
+      "youtubePublishedAt": "2024-05-24T12:00:00.000Z",
+      "listSortPublishedAtMs": 1716552000000,
+      "listSortPublishedAt": "2024-05-24T12:00:00.000Z",
+      "listSortSource": "youtube_published"
+    },
+    {
+      "id": "3518d40e-2566-44c0-9665-8a554eec81d1",
+      "title": "在加纳共和国离婚",
+      "displayTitle": "在加纳共和国离婚",
+      "originalArtist": "张碧晨、杨坤",
+      "canonicalArtistId": "zhang-bi-chen",
+      "coCanonicalArtistIds": [
+        "review/yang-kun"
+      ],
+      "canonicalArtistDisplayName": "张碧晨、杨坤",
+      "artistReviewStatus": "ok",
+      "artistResolutionNotes": [
+        "catalog_override_canonical"
+      ],
+      "tags": [
+        "华语流行"
+      ],
+      "categoryKeys": [
+        "cpop"
+      ],
+      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d2/4e/ab/d24eabf6-b08a-eca3-d404-5d7b75a103a5/5054197887253.jpg/600x600bb.jpg",
+      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/track-19398e19e2/audio.mp3",
+      "duration": "04:26",
+      "durationSeconds": 266,
+      "hasPracticeMode": true,
+      "importSource": "remote",
+      "slug": "在加纳共和国离婚",
+      "youtubeVideoUrl": "https://www.youtube.com/watch?v=3OH_evdWPvY",
+      "youtubeVideoTitle": null,
+      "youtubeVideoId": "3OH_evdWPvY",
+      "bilibiliVideoUrl": null,
+      "sheetUrl": "https://mymusic.st/cipmusic/171905",
+      "linkStatus": "linked",
+      "titles": {
+        "zhHans": "在加纳共和国离婚",
+        "en": "Zai Jia Na Gong He Guo Chi Hun"
+      },
+      "artists": {},
+      "supabaseCreatedAt": "2026-04-14T02:38:52.395399+00:00",
+      "youtubeSortIndex": 198,
+      "youtubePublishedAt": "2024-05-21T12:00:00.000Z",
+      "listSortPublishedAtMs": 1716292800000,
+      "listSortPublishedAt": "2024-05-21T12:00:00.000Z",
+      "listSortSource": "youtube_published"
+    },
+    {
+      "id": "bb229f9a-fdf9-4adb-a188-5bb82c559f84",
+      "title": "晚安大小姐",
+      "displayTitle": "晚安大小姐",
+      "originalArtist": "ASMRZ TANAKA, NEEDMORECASH",
+      "canonicalArtistId": "review/bb229f9a-fdf9-4adb-a188-5bb82c559f84",
+      "canonicalArtistDisplayName": "ASMRZ TANAKA",
+      "artistReviewStatus": "needsReview",
+      "artistResolutionNotes": [
+        "dictionary_miss"
+      ],
+      "tags": [
+        "华语流行"
+      ],
+      "categoryKeys": [
+        "cpop"
+      ],
+      "coverUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000CUtle0sk8Lw.jpg",
+      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/track-41b919ba69/audio.mp3",
+      "duration": "01:54",
+      "durationSeconds": 114,
+      "hasPracticeMode": true,
+      "importSource": "remote",
+      "slug": "晚安大小姐",
+      "youtubeVideoUrl": "https://www.youtube.com/watch?v=zPFzknues9U",
+      "youtubeVideoTitle": null,
+      "youtubeVideoId": "zPFzknues9U",
+      "bilibiliVideoUrl": null,
+      "sheetUrl": "https://mymusic.st/cipmusic/171353",
+      "linkStatus": "linked",
+      "titles": {
+        "zhHans": "晚安大小姐",
+        "en": "Wan An Da Xiao Jie"
+      },
+      "supabaseCreatedAt": "2026-04-14T02:42:51.447594+00:00",
+      "youtubeSortIndex": 199,
+      "youtubePublishedAt": "2024-05-17T12:00:00.000Z",
+      "listSortPublishedAtMs": 1715947200000,
+      "listSortPublishedAt": "2024-05-17T12:00:00.000Z",
+      "listSortSource": "youtube_published"
+    },
+    {
+      "id": "2338d6c4-aa3e-4ad8-8687-12b83130f73e",
+      "title": "希望有羽毛和翅膀",
+      "displayTitle": "希望有羽毛和翅膀",
+      "originalArtist": "知更鸟（Chevy）",
+      "canonicalArtistId": "chevy-robin",
+      "canonicalArtistDisplayName": "知更鸟（Chevy）",
+      "artistReviewStatus": "ok",
+      "artistResolutionNotes": [
+        "priority_explicit_artist_in_haystack"
+      ],
+      "tags": [
+        "韩流流行",
+        "游戏"
+      ],
+      "categoryKeys": [
+        "kpop",
+        "game"
+      ],
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273cc68eea0db7110e3b8cca14e",
+      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/track-08bb601a2f/audio.mp3",
+      "duration": "02:53",
+      "durationSeconds": 173,
+      "hasPracticeMode": true,
+      "importSource": "remote",
+      "slug": "希望有羽毛和翅膀",
+      "youtubeVideoUrl": "https://www.youtube.com/watch?v=eRdrAazByJY",
+      "youtubeVideoTitle": null,
+      "youtubeVideoId": "eRdrAazByJY",
+      "bilibiliVideoUrl": null,
+      "sheetUrl": "https://mymusic.st/cipmusic/170860",
+      "linkStatus": "linked",
+      "titles": {
+        "zhHans": "希望有羽毛和翅膀",
+        "en": "Hope is the thing with feathers"
+      },
+      "artists": {
+        "zhHans": "知更鸟（Chevy）",
+        "zhHant": "知更鳥（Chevy）",
+        "en": "Chevy"
+      },
+      "workProjectKey": "honkai-star-rail",
+      "supabaseCreatedAt": "2026-04-14T02:40:24.435064+00:00",
+      "youtubeSortIndex": 200,
+      "youtubePublishedAt": "2024-05-14T12:00:00.000Z",
+      "listSortPublishedAtMs": 1715688000000,
+      "listSortPublishedAt": "2024-05-14T12:00:00.000Z",
+      "listSortSource": "youtube_published"
+    },
+    {
+      "id": "581a6dd0-daf5-4e71-a623-3ca03d9efd1b",
+      "title": "那些我没说的话",
+      "displayTitle": "那些我没说的话",
+      "originalArtist": "时代少年团",
+      "canonicalArtistId": "tnt",
+      "canonicalArtistDisplayName": "时代少年团",
+      "artistReviewStatus": "ok",
+      "artistResolutionNotes": [
+        "priority_explicit_artist_in_haystack"
+      ],
+      "tags": [
+        "华语流行"
+      ],
+      "categoryKeys": [
+        "cpop"
+      ],
+      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/90/70/5c90709b-e1b1-63f9-fdc0-f126508094b5/4894972124309.jpg/600x600bb.jpg",
+      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/track-46b244398a/audio.mp3",
+      "duration": "03:35",
+      "durationSeconds": 215,
+      "hasPracticeMode": true,
+      "importSource": "remote",
+      "slug": "那些我没说的话",
+      "youtubeVideoUrl": "https://www.youtube.com/watch?v=z_oZzvAn1cI",
+      "youtubeVideoTitle": null,
+      "youtubeVideoId": "z_oZzvAn1cI",
+      "bilibiliVideoUrl": null,
+      "sheetUrl": "https://mymusic.st/cipmusic/170340",
+      "linkStatus": "linked",
+      "titles": {
+        "zhHans": "那些我没说的话",
+        "en": "Na Xie Wo Mei Shuo De Hua"
+      },
+      "artists": {
+        "zhHans": "时代少年团",
+        "zhHant": "時代少年團",
+        "en": "Teens In Times"
+      },
+      "supabaseCreatedAt": "2026-04-14T02:47:25.060783+00:00",
+      "youtubeSortIndex": 201,
+      "youtubePublishedAt": "2024-05-11T12:00:00.000Z",
+      "listSortPublishedAtMs": 1715428800000,
+      "listSortPublishedAt": "2024-05-11T12:00:00.000Z",
+      "listSortSource": "youtube_published"
+    },
+    {
+      "id": "8c907756-d994-4e83-a95c-7ce806fbed5c",
+      "title": "向阳而生日出版",
+      "displayTitle": "向阳而生日出版",
+      "originalArtist": "华晨宇",
+      "canonicalArtistId": "hua-chen-yu",
+      "canonicalArtistDisplayName": "华晨宇",
+      "artistReviewStatus": "ok",
+      "artistResolutionNotes": [
+        "priority_explicit_artist_in_haystack"
+      ],
+      "tags": [
+        "华语流行"
+      ],
+      "categoryKeys": [
+        "cpop"
+      ],
+      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ed/70/8e/ed708edf-c1d4-3d8c-4297-4ded3e7575b6/4894894822857.jpg/600x600bb.jpg",
+      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/track-6526835c76/audio.mp3",
+      "duration": "15:47",
+      "durationSeconds": 947,
+      "hasPracticeMode": true,
+      "importSource": "remote",
+      "slug": "向阳而生日出版",
+      "youtubeVideoUrl": "https://www.youtube.com/watch?v=slkIcIS-VaY",
+      "youtubeVideoTitle": "华晨宇 Hua Chenyu 《向阳而生》日出LIVE15分钟版 'Growing Toward the Sun' Piano Cover | Piano by CIP Music",
+      "youtubeVideoId": "slkIcIS-VaY",
+      "bilibiliVideoUrl": null,
+      "sheetUrl": "https://mymusic.st/cipmusic/169723",
+      "linkStatus": "linked",
+      "titles": {
+        "zhHans": "向阳而生日出版",
+        "en": "Xiang Yang Er Sheng Ri Chu Ban"
+      },
+      "artists": {
+        "zhHans": "华晨宇",
+        "zhHant": "華晨宇",
+        "en": "Hua Chenyu"
+      },
+      "supabaseCreatedAt": "2026-04-14T02:38:21.797558+00:00",
+      "youtubeSortIndex": 202,
+      "youtubePublishedAt": "2024-05-08T12:00:00.000Z",
+      "listSortPublishedAtMs": 1715169600000,
+      "listSortPublishedAt": "2024-05-08T12:00:00.000Z",
+      "listSortSource": "youtube_published"
+    },
+    {
+      "id": "78c30a6b-e933-413d-8008-b2c7000763aa",
+      "title": "Sweat",
+      "displayTitle": "Sweat",
+      "originalArtist": "ZEROBASEONE",
+      "canonicalArtistId": "zerobaseone",
+      "canonicalArtistDisplayName": "ZEROBASEONE",
+      "artistReviewStatus": "ok",
+      "artistResolutionNotes": [
+        "priority_explicit_artist_in_haystack"
+      ],
+      "tags": [
+        "韩流流行"
+      ],
+      "categoryKeys": [
+        "kpop"
+      ],
+      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/8a/8a/608a8ad6-4808-9e8c-39b9-e444dd3333ba/888272132878_Cover.jpg/600x600bb.jpg",
+      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/sweat/audio.mp3",
+      "duration": "03:12",
+      "durationSeconds": 192,
+      "hasPracticeMode": true,
+      "importSource": "remote",
+      "slug": "sweat",
+      "youtubeVideoUrl": "https://www.youtube.com/watch?v=sxpv6hMixe8",
+      "youtubeVideoTitle": null,
+      "youtubeVideoId": "sxpv6hMixe8",
+      "bilibiliVideoUrl": null,
+      "sheetUrl": "https://mymusic.st/cipmusic/169260",
+      "linkStatus": "linked",
+      "artists": {
+        "zhHans": "ZEROBASEONE",
+        "zhHant": "ZEROBASEONE",
+        "en": "ZEROBASEONE"
+      },
+      "supabaseCreatedAt": "2026-04-14T02:33:05.246458+00:00",
+      "youtubeSortIndex": 203,
+      "youtubePublishedAt": "2024-05-05T12:00:00.000Z",
+      "listSortPublishedAtMs": 1714910400000,
+      "listSortPublishedAt": "2024-05-05T12:00:00.000Z",
+      "listSortSource": "youtube_published"
+    },
+    {
       "id": "cbcbb766-9f37-4bb7-b09f-98962a50bb5d",
       "title": "永不熄灭的火焰",
       "displayTitle": "永不熄灭的火焰",
@@ -3835,504 +4325,6 @@
       "youtubePublishedAt": "2023-07-27T12:00:00.000Z",
       "listSortPublishedAtMs": 1690459200000,
       "listSortPublishedAt": "2023-07-27T12:00:00.000Z",
-      "listSortSource": "youtube_published"
-    },
-    {
-      "id": "87d9b6a9-b207-4594-999d-34cd2d593d91",
-      "title": "灯火万家",
-      "displayTitle": "灯火万家",
-      "originalArtist": "王赫野",
-      "canonicalArtistId": "wang-he-ye",
-      "canonicalArtistDisplayName": "王赫野",
-      "artistReviewStatus": "ok",
-      "artistResolutionNotes": [
-        "priority_explicit_artist_in_haystack"
-      ],
-      "tags": [
-        "影视"
-      ],
-      "categoryKeys": [
-        "film"
-      ],
-      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273c289b8f87741a999f5b964e5",
-      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/track-4a6dc765b6/audio.mp3",
-      "duration": "03:37",
-      "durationSeconds": 217,
-      "hasPracticeMode": true,
-      "importSource": "remote",
-      "slug": "灯火万家",
-      "youtubeVideoUrl": "https://www.youtube.com/watch?v=lM6n8YPsXSI",
-      "youtubeVideoTitle": "《我的人间烟火》OST《灯火万家》王赫野 钢琴版 | Piano Cover by CIP Music",
-      "youtubeVideoId": "lM6n8YPsXSI",
-      "bilibiliVideoUrl": null,
-      "sheetUrl": "https://mymusic.st/cipmusic/117610",
-      "linkStatus": "linked",
-      "titles": {
-        "zhHans": "灯火万家",
-        "en": "Deng Huo Wan Jia"
-      },
-      "artists": {
-        "zhHans": "王赫野",
-        "zhHant": "王赫野",
-        "en": "Wang Heye"
-      },
-      "supabaseCreatedAt": "2026-04-14T02:44:14.276764+00:00",
-      "youtubeSortIndex": 300,
-      "youtubePublishedAt": "2023-07-22T12:00:00.000Z",
-      "listSortPublishedAtMs": 1690027200000,
-      "listSortPublishedAt": "2023-07-22T12:00:00.000Z",
-      "listSortSource": "youtube_published"
-    },
-    {
-      "id": "253864d1-4f1a-486b-86a2-d6f4d8fa097d",
-      "title": "楼外楼",
-      "displayTitle": "楼外楼",
-      "originalArtist": "时代少年团",
-      "canonicalArtistId": "tnt",
-      "canonicalArtistDisplayName": "时代少年团",
-      "artistReviewStatus": "ok",
-      "artistResolutionNotes": [
-        "priority_explicit_artist_in_haystack"
-      ],
-      "tags": [
-        "华语流行"
-      ],
-      "categoryKeys": [
-        "cpop"
-      ],
-      "coverUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000baZsq3XftLq.jpg",
-      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/track-90dd2e878a/audio.mp3",
-      "duration": "03:27",
-      "durationSeconds": 207,
-      "hasPracticeMode": true,
-      "importSource": "remote",
-      "slug": "楼外楼",
-      "youtubeVideoUrl": "https://www.youtube.com/watch?v=_hiUpXazs7E",
-      "youtubeVideoTitle": null,
-      "youtubeVideoId": "_hiUpXazs7E",
-      "bilibiliVideoUrl": null,
-      "sheetUrl": "https://mymusic.st/cipmusic/118115",
-      "linkStatus": "linked",
-      "titles": {
-        "zhHans": "楼外楼",
-        "en": "Lou Wai Lou"
-      },
-      "artists": {
-        "zhHans": "时代少年团",
-        "zhHant": "時代少年團",
-        "en": "Teens In Times"
-      },
-      "supabaseCreatedAt": "2026-04-14T02:43:38.843194+00:00",
-      "youtubeSortIndex": 301,
-      "youtubePublishedAt": "2023-07-18T12:00:00.000Z",
-      "listSortPublishedAtMs": 1689681600000,
-      "listSortPublishedAt": "2023-07-18T12:00:00.000Z",
-      "listSortSource": "youtube_published"
-    },
-    {
-      "id": "a8208678-2676-4d63-b8ea-1e23f0dd3275",
-      "title": "当我奔向你",
-      "displayTitle": "当我奔向你",
-      "originalArtist": "林晨阳",
-      "canonicalArtistId": "from-youtube/林晨阳",
-      "canonicalArtistDisplayName": "林晨阳",
-      "artistReviewStatus": "ok",
-      "artistResolutionNotes": [
-        "youtube_title_freeform"
-      ],
-      "tags": [
-        "华语流行",
-        "影视"
-      ],
-      "categoryKeys": [
-        "cpop",
-        "film"
-      ],
-      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273623351a17ae7fad161155772",
-      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/track-bfde4cac1d/audio.mp3",
-      "duration": "03:22",
-      "durationSeconds": 202,
-      "hasPracticeMode": true,
-      "importSource": "remote",
-      "slug": "当我奔向你",
-      "youtubeVideoUrl": "https://www.youtube.com/watch?v=zvESg9Or6FM",
-      "youtubeVideoTitle": "林晨阳《当我飞奔向你》\"When I Fly Towards You\" 主题曲《当我奔向你》钢琴版  Piano Cover | Piano by CIP Music",
-      "youtubeVideoId": "zvESg9Or6FM",
-      "bilibiliVideoUrl": null,
-      "sheetUrl": "https://mymusic.st/cipmusic/113349",
-      "linkStatus": "linked",
-      "titles": {
-        "zhHans": "当我奔向你",
-        "en": "Dang Wo Ben Xiang Ni"
-      },
-      "artists": {
-        "zhHans": "林晨阳",
-        "zhHant": "林晨陽",
-        "en": "Lin Chenyang"
-      },
-      "supabaseCreatedAt": "2026-04-14T02:40:36.116017+00:00",
-      "youtubeSortIndex": 302,
-      "youtubePublishedAt": "2023-07-16T12:00:00.000Z",
-      "listSortPublishedAtMs": 1689508800000,
-      "listSortPublishedAt": "2023-07-16T12:00:00.000Z",
-      "listSortSource": "youtube_published"
-    },
-    {
-      "id": "8dfcdfde-9552-4a21-9a90-f9bb1677380a",
-      "title": "In bloom",
-      "displayTitle": "In bloom",
-      "originalArtist": "ZEROBASEONE",
-      "canonicalArtistId": "zerobaseone",
-      "canonicalArtistDisplayName": "ZEROBASEONE",
-      "artistReviewStatus": "ok",
-      "artistResolutionNotes": [
-        "priority_explicit_artist_in_haystack"
-      ],
-      "tags": [
-        "韩流流行"
-      ],
-      "categoryKeys": [
-        "kpop"
-      ],
-      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/88/54/86/88548618-63ed-4bf1-65dd-51fb0d4f2d57/888272119350_Cover.jpg/600x600bb.jpg",
-      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/in-bloom/audio.mp3",
-      "duration": "02:59",
-      "durationSeconds": 179,
-      "hasPracticeMode": true,
-      "importSource": "remote",
-      "slug": "in bloom",
-      "youtubeVideoUrl": "https://www.youtube.com/watch?v=9oml0DbhSxg",
-      "youtubeVideoTitle": null,
-      "youtubeVideoId": "9oml0DbhSxg",
-      "bilibiliVideoUrl": null,
-      "sheetUrl": "https://mymusic.st/cipmusic/117610",
-      "linkStatus": "linked",
-      "artists": {
-        "zhHans": "ZEROBASEONE",
-        "zhHant": "ZEROBASEONE",
-        "en": "ZEROBASEONE"
-      },
-      "supabaseCreatedAt": "2026-04-14T02:28:42.12647+00:00",
-      "youtubeSortIndex": 303,
-      "youtubePublishedAt": "2023-07-14T12:00:00.000Z",
-      "listSortPublishedAtMs": 1689336000000,
-      "listSortPublishedAt": "2023-07-14T12:00:00.000Z",
-      "listSortSource": "youtube_published"
-    },
-    {
-      "id": "93c931d6-96fd-4df3-b866-60ec3d53d347",
-      "title": "Butterfly effect",
-      "displayTitle": "Butterfly effect",
-      "originalArtist": "EXO",
-      "canonicalArtistId": "exo",
-      "canonicalArtistDisplayName": "EXO",
-      "artistReviewStatus": "ok",
-      "artistResolutionNotes": [
-        "priority_explicit_artist_in_haystack"
-      ],
-      "tags": [
-        "韩流流行"
-      ],
-      "categoryKeys": [
-        "kpop"
-      ],
-      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/28/59/de/2859de3b-c003-816e-4f28-71d40b04697d/cover.jpg/600x600bb.jpg",
-      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/butterfly-effect/audio.mp3",
-      "duration": "03:11",
-      "durationSeconds": 191,
-      "hasPracticeMode": true,
-      "importSource": "remote",
-      "slug": "butterfly effect",
-      "youtubeVideoUrl": "https://www.youtube.com/watch?v=oxr23QTDSdo",
-      "youtubeVideoTitle": null,
-      "youtubeVideoId": "oxr23QTDSdo",
-      "bilibiliVideoUrl": null,
-      "sheetUrl": "https://mymusic.st/cipmusic/116302",
-      "linkStatus": "linked",
-      "artists": {
-        "zhHans": "EXO",
-        "zhHant": "EXO",
-        "en": "EXO"
-      },
-      "supabaseCreatedAt": "2026-04-14T02:14:47.195888+00:00",
-      "youtubeSortIndex": 304,
-      "youtubePublishedAt": "2023-07-13T12:00:00.000Z",
-      "listSortPublishedAtMs": 1689249600000,
-      "listSortPublishedAt": "2023-07-13T12:00:00.000Z",
-      "listSortSource": "youtube_published"
-    },
-    {
-      "id": "03c0ea07-e465-45c0-8b2e-93cc85a3d8eb",
-      "title": "Super shy",
-      "displayTitle": "Super shy",
-      "originalArtist": "NewJeans",
-      "canonicalArtistId": "newjeans",
-      "canonicalArtistDisplayName": "NewJeans",
-      "artistReviewStatus": "ok",
-      "artistResolutionNotes": [
-        "priority_explicit_artist_in_haystack"
-      ],
-      "tags": [
-        "韩流流行"
-      ],
-      "categoryKeys": [
-        "kpop"
-      ],
-      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/63/e5/e2/63e5e2e4-829b-924d-a1dc-8058a1d69bd4/196922462702_Cover.jpg/600x600bb.jpg",
-      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/super-shy/audio.mp3",
-      "duration": "02:36",
-      "durationSeconds": 156,
-      "hasPracticeMode": true,
-      "importSource": "remote",
-      "slug": "super shy",
-      "youtubeVideoUrl": "https://www.youtube.com/watch?v=YBskJoHUViQ",
-      "youtubeVideoTitle": "NewJeans  뉴진스 《Super Shy》 Piano Cover | Piano by CIP Music",
-      "youtubeVideoId": "YBskJoHUViQ",
-      "bilibiliVideoUrl": null,
-      "sheetUrl": "https://mymusic.st/cipmusic/117244",
-      "linkStatus": "linked",
-      "titles": {
-        "en": "Super Shy"
-      },
-      "artists": {
-        "zhHans": "NewJeans",
-        "zhHant": "NewJeans",
-        "en": "NewJeans"
-      },
-      "supabaseCreatedAt": "2026-04-14T02:33:00.050224+00:00",
-      "youtubeSortIndex": 305,
-      "youtubePublishedAt": "2023-07-12T12:00:00.000Z",
-      "listSortPublishedAtMs": 1689163200000,
-      "listSortPublishedAt": "2023-07-12T12:00:00.000Z",
-      "listSortSource": "youtube_published"
-    },
-    {
-      "id": "27d8d1ed-caf9-4767-8c6c-47cbae8f29d2",
-      "title": "我想我会",
-      "displayTitle": "我想我会",
-      "originalArtist": "尹露浠",
-      "canonicalArtistId": "review/27d8d1ed-caf9-4767-8c6c-47cbae8f29d2",
-      "canonicalArtistDisplayName": "尹露浠",
-      "artistReviewStatus": "needsReview",
-      "artistResolutionNotes": [
-        "dictionary_miss"
-      ],
-      "tags": [
-        "华语流行",
-        "影视"
-      ],
-      "categoryKeys": [
-        "cpop",
-        "film"
-      ],
-      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273623351a17ae7fad161155772",
-      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/track-c151c66314/audio.mp3",
-      "duration": "03:55",
-      "durationSeconds": 235,
-      "hasPracticeMode": true,
-      "importSource": "remote",
-      "slug": "我想我会",
-      "youtubeVideoUrl": "https://www.youtube.com/watch?v=SyBImedt-Nw",
-      "youtubeVideoTitle": null,
-      "youtubeVideoId": "SyBImedt-Nw",
-      "bilibiliVideoUrl": null,
-      "sheetUrl": "https://mymusic.st/cipmusic/116897",
-      "linkStatus": "linked",
-      "titles": {
-        "zhHans": "我想我会",
-        "en": "Wo Xiang Wo Hui"
-      },
-      "supabaseCreatedAt": "2026-04-14T02:41:30.972367+00:00",
-      "youtubeSortIndex": 306,
-      "youtubePublishedAt": "2023-07-10T12:00:00.000Z",
-      "listSortPublishedAtMs": 1688990400000,
-      "listSortPublishedAt": "2023-07-10T12:00:00.000Z",
-      "listSortSource": "youtube_published"
-    },
-    {
-      "id": "d235c8ce-c52b-4fba-bf62-d518eb3ea3d1",
-      "title": "想你的365天",
-      "displayTitle": "想你的365天",
-      "originalArtist": "李玟 主题曲",
-      "canonicalArtistId": "li-wen-coco",
-      "canonicalArtistDisplayName": "李玟",
-      "artistReviewStatus": "ok",
-      "artistResolutionNotes": [
-        "priority_explicit_artist_in_haystack"
-      ],
-      "tags": [
-        "华语流行",
-        "影视"
-      ],
-      "categoryKeys": [
-        "cpop",
-        "film"
-      ],
-      "coverUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003fHjgK3Ts4J4.jpg",
-      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/365/audio.mp3",
-      "duration": "01:27",
-      "durationSeconds": 87,
-      "hasPracticeMode": true,
-      "importSource": "remote",
-      "slug": "想你的365天",
-      "youtubeVideoUrl": "https://www.youtube.com/watch?v=XLykRHSl5EY",
-      "youtubeVideoTitle": null,
-      "youtubeVideoId": "XLykRHSl5EY",
-      "bilibiliVideoUrl": null,
-      "sheetUrl": null,
-      "linkStatus": "linked",
-      "titles": {
-        "zhHans": "想你的365天",
-        "en": "Xiang Ni De 365tian"
-      },
-      "artists": {
-        "zhHans": "李玟",
-        "zhHant": "李玟",
-        "en": "CoCo Lee"
-      },
-      "supabaseCreatedAt": "2026-04-14T02:41:03.3166+00:00",
-      "youtubeSortIndex": 308,
-      "youtubePublishedAt": "2023-07-06T12:00:00.000Z",
-      "listSortPublishedAtMs": 1688644800000,
-      "listSortPublishedAt": "2023-07-06T12:00:00.000Z",
-      "listSortSource": "youtube_published"
-    },
-    {
-      "id": "bb80ec85-536a-417c-b4b7-b4f92d08c373",
-      "title": "I hate goodbye",
-      "displayTitle": "I hate goodbye",
-      "originalArtist": "INTO1",
-      "canonicalArtistId": "into1",
-      "canonicalArtistDisplayName": "INTO1",
-      "artistReviewStatus": "ok",
-      "artistResolutionNotes": [
-        "priority_explicit_artist_in_haystack"
-      ],
-      "tags": [
-        "华语流行"
-      ],
-      "categoryKeys": [
-        "cpop"
-      ],
-      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e3/e0/e1/e3e0e19d-3f6b-97f2-ceaa-fbc36244f708/artwork.jpg/600x600bb.jpg",
-      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/i-hate-goodbye/audio.mp3",
-      "duration": "03:51",
-      "durationSeconds": 231,
-      "hasPracticeMode": true,
-      "importSource": "remote",
-      "slug": "i hate goodbye",
-      "youtubeVideoUrl": "https://www.youtube.com/watch?v=OJIx6Ql3fwc",
-      "youtubeVideoTitle": null,
-      "youtubeVideoId": "OJIx6Ql3fwc",
-      "bilibiliVideoUrl": null,
-      "sheetUrl": "https://mymusic.st/cipmusic/115940",
-      "linkStatus": "linked",
-      "artists": {
-        "zhHans": "INTO1",
-        "zhHant": "INTO1",
-        "en": "INTO1"
-      },
-      "supabaseCreatedAt": "2026-04-14T02:28:30.769058+00:00",
-      "youtubeSortIndex": 309,
-      "youtubePublishedAt": "2023-07-02T12:00:00.000Z",
-      "listSortPublishedAtMs": 1688299200000,
-      "listSortPublishedAt": "2023-07-02T12:00:00.000Z",
-      "listSortSource": "youtube_published"
-    },
-    {
-      "id": "f448704c-05ee-42e7-a1d1-4db10c9cf09e",
-      "title": "笼",
-      "displayTitle": "笼",
-      "originalArtist": "张碧晨",
-      "canonicalArtistId": "zhang-bi-chen",
-      "canonicalArtistDisplayName": "张碧晨",
-      "artistReviewStatus": "ok",
-      "artistResolutionNotes": [
-        "priority_explicit_artist_in_haystack"
-      ],
-      "tags": [
-        "华语流行",
-        "影视"
-      ],
-      "categoryKeys": [
-        "cpop",
-        "film"
-      ],
-      "coverUrl": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002XBCf92YhyqT.jpg",
-      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/track-7a99ff6ecb/audio.mp3",
-      "duration": "04:40",
-      "durationSeconds": 280,
-      "hasPracticeMode": true,
-      "importSource": "remote",
-      "slug": "笼",
-      "youtubeVideoUrl": "https://www.youtube.com/watch?v=5xoRAzJx9YQ",
-      "youtubeVideoTitle": null,
-      "youtubeVideoId": "5xoRAzJx9YQ",
-      "bilibiliVideoUrl": null,
-      "sheetUrl": "https://mymusic.st/cipmusic/115126",
-      "linkStatus": "linked",
-      "titles": {
-        "zhHans": "笼",
-        "en": "Long"
-      },
-      "artists": {
-        "zhHans": "张碧晨",
-        "zhHant": "張碧晨",
-        "en": "Zhang Bichen"
-      },
-      "supabaseCreatedAt": "2026-04-14T02:45:13.384457+00:00",
-      "youtubeSortIndex": 310,
-      "youtubePublishedAt": "2023-06-27T12:00:00.000Z",
-      "listSortPublishedAtMs": 1687867200000,
-      "listSortPublishedAt": "2023-06-27T12:00:00.000Z",
-      "listSortSource": "youtube_published"
-    },
-    {
-      "id": "32823589-f5ec-4385-a7da-b7bb4688a2bf",
-      "title": "璀璨冒险人",
-      "displayTitle": "璀璨冒险人",
-      "originalArtist": "周深 动漫",
-      "canonicalArtistId": "zhou-shen",
-      "canonicalArtistDisplayName": "周深",
-      "artistReviewStatus": "ok",
-      "artistResolutionNotes": [
-        "priority_explicit_artist_in_haystack"
-      ],
-      "tags": [
-        "华语流行",
-        "动漫"
-      ],
-      "categoryKeys": [
-        "cpop",
-        "anime"
-      ],
-      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d7/ff/b1/d7ffb1f9-fb8c-3b17-7e0a-17529e15aa96/6942248300013.jpg/600x600bb.jpg",
-      "mp3Url": "https://hngtwkayovuxhiqustsa.supabase.co/storage/v1/object/public/songs/songs/track-54788db9e9/audio.mp3",
-      "duration": "04:28",
-      "durationSeconds": 268,
-      "hasPracticeMode": true,
-      "importSource": "remote",
-      "slug": "璀璨冒险人",
-      "youtubeVideoUrl": "https://www.youtube.com/watch?v=WWYz1r4k0mw",
-      "youtubeVideoTitle": null,
-      "youtubeVideoId": "WWYz1r4k0mw",
-      "bilibiliVideoUrl": null,
-      "sheetUrl": "https://mymusic.st/cipmusic/114763",
-      "linkStatus": "linked",
-      "titles": {
-        "zhHans": "璀璨冒险人",
-        "en": "Cui Can Mou Xian Ren"
-      },
-      "artists": {
-        "zhHans": "周深",
-        "zhHant": "周深",
-        "en": "Zhou Shen"
-      },
-      "supabaseCreatedAt": "2026-04-14T02:44:37.932015+00:00",
-      "youtubeSortIndex": 311,
-      "youtubePublishedAt": "2023-06-24T12:00:00.000Z",
-      "listSortPublishedAtMs": 1687608000000,
-      "listSortPublishedAt": "2023-06-24T12:00:00.000Z",
       "listSortSource": "youtube_published"
     }
   ]
